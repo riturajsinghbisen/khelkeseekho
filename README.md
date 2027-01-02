@@ -1,2 +1,2 @@
 # khelkeseekho
-Khelo bhi, samjho bhi..
+Khelo bhi, samjho bhi.
